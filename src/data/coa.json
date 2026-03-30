@@ -1,0 +1,4070 @@
+[
+  {
+    "code": "4000-0000",
+    "name": "Gross Potential Rent",
+    "category": "Market Rent",
+    "subcategory": "Gross Rent"
+  },
+  {
+    "code": "4000-0100",
+    "name": "Rent",
+    "category": "Market Rent",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4000-0200",
+    "name": "Accelerated Rent",
+    "category": "Economic Vacancy",
+    "subcategory": "Rent Adjustments"
+  },
+  {
+    "code": "4000-0300",
+    "name": "Loss to Lease",
+    "category": "Economic Vacancy",
+    "subcategory": "Rent Adjustments"
+  },
+  {
+    "code": "4000-0400",
+    "name": "Gain to Lease",
+    "category": "Economic Vacancy",
+    "subcategory": "Rent Adjustments"
+  },
+  {
+    "code": "4000-0700",
+    "name": "Loss To Bed",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4030-1000",
+    "name": "Loss to Lease",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4050",
+    "name": "Management Fee Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4050-0000",
+    "name": "Management Fee Income",
+    "category": "Management Fee",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4055",
+    "name": "Castle Student Housing Canadian Management Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4055-0000",
+    "name": "Management Fee Income",
+    "category": "Management Fee",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4056",
+    "name": "Foundry Georgian Management Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4056-0000",
+    "name": "Management Fee Income",
+    "category": "Management Fee",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4056-0010",
+    "name": "Foundry 1805",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4056-020",
+    "name": "Foundry Lofts",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4057",
+    "name": "Foundry Mack Management Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4057-0000",
+    "name": "Management Fee Income",
+    "category": "Management Fee",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4058",
+    "name": "Foundry Princess Management Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4058-0000",
+    "name": "Management Fee Income",
+    "category": "Management Fee",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4059",
+    "name": "Foundry Simcoe Management Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4059-0000",
+    "name": "Management Fee Income",
+    "category": "Management Fee",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4060-1000",
+    "name": "CollegePlace Partners Asset Management",
+    "category": "Other Resident Income",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4060-2000",
+    "name": "Stadium150 Asset Management",
+    "category": "Other Resident Income",
+    "subcategory": "Management Fees"
+  },
+  {
+    "code": "4100-0010",
+    "name": "Vacancy Loss",
+    "category": "Vacancy Loss",
+    "subcategory": "Physical Vacancy"
+  },
+  {
+    "code": "4100-0030",
+    "name": "Non Rev Producing Units",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0040",
+    "name": "Model",
+    "category": "Economic Vacancy",
+    "subcategory": "Model Units"
+  },
+  {
+    "code": "4100-0050",
+    "name": "Employee Units",
+    "category": "Economic Vacancy",
+    "subcategory": "Employee Units"
+  },
+  {
+    "code": "4100-0070",
+    "name": "Courtesy Officer Units",
+    "category": "Economic Vacancy",
+    "subcategory": "\""
+  },
+  {
+    "code": "4100-0100",
+    "name": "Rental Concessions",
+    "category": "Economic Vacancy",
+    "subcategory": "Concessions"
+  },
+  {
+    "code": "4100-0110",
+    "name": "Recurring Concessions",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0120",
+    "name": "Other Concessions",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0130",
+    "name": "Pandemic/Natural Disaster Concessions",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0140",
+    "name": "Referral Rent Credit",
+    "category": "Economic Vacancy",
+    "subcategory": "Concessions"
+  },
+  {
+    "code": "4100-0150",
+    "name": "Prior Period Rent Adjustment",
+    "category": "Economic Vacancy",
+    "subcategory": "Rent Adjustments"
+  },
+  {
+    "code": "4100-0160",
+    "name": "Prior Year Income Accrual Adj.",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0170",
+    "name": "Rents Collected by Prior Mgmt",
+    "category": "Economic Vacancy",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0180",
+    "name": "Bad Debt Loss",
+    "category": "Economic Vacancy",
+    "subcategory": "Bad Debt"
+  },
+  {
+    "code": "4100-0190",
+    "name": "Bad Debt Collections",
+    "category": "Economic Vacancy",
+    "subcategory": "Bad Debt"
+  },
+  {
+    "code": "4100-0200",
+    "name": "Bad Debt Expense",
+    "category": "Economic Vacancy",
+    "subcategory": "Bad Debt"
+  },
+  {
+    "code": "4100-0230",
+    "name": "Base Rent - Commercial",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4100-0250",
+    "name": "Unearned Rent Income",
+    "category": "Market Rent",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0010",
+    "name": "Beginning Balance",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0020",
+    "name": "Laundry Income",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0030",
+    "name": "Washer/Dryer Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0040",
+    "name": "Washer/Dryer Expense",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0050",
+    "name": "Appliance / Furniture Rental",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0060",
+    "name": "Application Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0070",
+    "name": "Carport Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0080",
+    "name": "Garage Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0090",
+    "name": "Parking/Garage Non-Tenant",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0100",
+    "name": "Parking/Garage Revenue",
+    "category": "Other Resident Income",
+    "subcategory": "Parking"
+  },
+  {
+    "code": "4200-0105",
+    "name": "Transportation Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0110",
+    "name": "Parking Expense (Contra Rev)",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0120",
+    "name": "Storage Rent Income",
+    "category": "Other Resident Income",
+    "subcategory": "Storage"
+  },
+  {
+    "code": "4200-0130",
+    "name": "Damages",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0140",
+    "name": "Cleaning Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0150",
+    "name": "Lease Cancellation Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0160",
+    "name": "Redec Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0170",
+    "name": "Month-to-Month Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0180",
+    "name": "Short Term Lease Premium",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0190",
+    "name": "Transfer Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0200",
+    "name": "Amenities Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0210",
+    "name": "Pet Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0220",
+    "name": "Non-Refundable Pet Deposit",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0230",
+    "name": "Pet Rent",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0240",
+    "name": "NSF Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0250",
+    "name": "Late Charges",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0260",
+    "name": "Admin Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0270",
+    "name": "Key/Lock Charges",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0280",
+    "name": "Non-Refundable Security Deposit Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0290",
+    "name": "Legal Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0300",
+    "name": "Guest Suite Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0310",
+    "name": "Maid Service",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0320",
+    "name": "Property Tax Reimbursement",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0330",
+    "name": "Resident Liability Insurance",
+    "category": "Other Resident Income",
+    "subcategory": "Insurance"
+  },
+  {
+    "code": "4200-0340",
+    "name": "Rental Extenstion",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0350",
+    "name": "Service of Notice Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0360",
+    "name": "Payment Plan Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0370",
+    "name": "Premium Charge",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0380",
+    "name": "Lease Violation Fee",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4200-0390",
+    "name": "Convenience Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0400",
+    "name": "Lease Buyout",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4200-0410",
+    "name": "Double Occupancy Premium",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4300-0010",
+    "name": "Reimbursed Electricity",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0020",
+    "name": "Reimbursed Gas",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0030",
+    "name": "Reimbursed Utilities",
+    "category": "RUBS",
+    "subcategory": "Utility Reimbursement"
+  },
+  {
+    "code": "4300-0040",
+    "name": "Reimbursed Water",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0050",
+    "name": "Reimbursed Sewer",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0060",
+    "name": "Reimbursed Trash Removal",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0070",
+    "name": "Valet Trash",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0080",
+    "name": "Utility Billing Admin",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4300-0090",
+    "name": "Utility Billing Setup Fees",
+    "category": "RUBS",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0010",
+    "name": "Other Misc. Income",
+    "category": "Other Resident Income",
+    "subcategory": "Miscellaneous"
+  },
+  {
+    "code": "4400-0020",
+    "name": "Clubhouse Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0030",
+    "name": "Vending Income",
+    "category": "Other Resident Income",
+    "subcategory": "\""
+  },
+  {
+    "code": "4400-0040",
+    "name": "Interest Income",
+    "category": "Other Resident Income",
+    "subcategory": "Interest"
+  },
+  {
+    "code": "4400-0050",
+    "name": "Interest Income - Security Deposits",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0060",
+    "name": "Interest Income - Escrow",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0070",
+    "name": "Interest Income - Misc",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0080",
+    "name": "Interest Income - Investment",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0090",
+    "name": "Communication Fee Income",
+    "category": "Other Resident Income",
+    "subcategory": "Resident Fees"
+  },
+  {
+    "code": "4400-0100",
+    "name": "Communication Fee Expense",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0110",
+    "name": "Collection Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0120",
+    "name": "Homeowners Dues",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0130",
+    "name": "Homeowners Fees",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0140",
+    "name": "Gain/Loss on Sale",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0150",
+    "name": "Rebate Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0160",
+    "name": "Deposit Guarantee Premium",
+    "category": "Other Resident Income",
+    "subcategory": "Insurance"
+  },
+  {
+    "code": "4400-0170",
+    "name": "Unrealized Gain / Loss",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0175",
+    "name": "Pest Control Income",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4400-0180",
+    "name": "Resident Programs Income",
+    "category": "Other Resident Income",
+    "subcategory": "Programs"
+  },
+  {
+    "code": "4400-0300",
+    "name": "Vending Income",
+    "category": "Other Resident Income",
+    "subcategory": "Vending"
+  },
+  {
+    "code": "4500-0010",
+    "name": "Retail Rental Income",
+    "category": "Commercial Income",
+    "subcategory": "Commercial Rent"
+  },
+  {
+    "code": "4500-0020",
+    "name": "Deferred Retail Rent",
+    "category": "Commercial Income",
+    "subcategory": "Commercial Fees"
+  },
+  {
+    "code": "4500-0030",
+    "name": "Retail 2nd Space",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0040",
+    "name": "Rent Concession - Retail",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0050",
+    "name": "Retail Vacancy",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0060",
+    "name": "Percentage Rent",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0070",
+    "name": "Retail Garage Income",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0080",
+    "name": "Retail Income CAM",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0090",
+    "name": "Retail Income Tax",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0100",
+    "name": "Retail Income Insurance",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4500-0110",
+    "name": "CAM Reconcile Adjustment",
+    "category": "Commercial Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "4999-9999",
+    "name": "Beginning Balance [SYSTEM]",
+    "category": "Commercial Income",
+    "subcategory": "\""
+  },
+  {
+    "code": "5085-0000",
+    "name": "Deposit Guarantee Premium",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5090",
+    "name": "Renters Insurance",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5100-0010",
+    "name": "Office Staff Wages",
+    "category": "Payroll",
+    "subcategory": "Wages"
+  },
+  {
+    "code": "5100-0020",
+    "name": "Leasing Wages",
+    "category": "Payroll",
+    "subcategory": "Wages"
+  },
+  {
+    "code": "5100-0030",
+    "name": "Maintenance & Grounds Wages",
+    "category": "Payroll",
+    "subcategory": "Wages"
+  },
+  {
+    "code": "5100-0040",
+    "name": "Janitorial Wages",
+    "category": "Payroll",
+    "subcategory": "Wages"
+  },
+  {
+    "code": "5100-0050",
+    "name": "Cleaning Supervisor Wages",
+    "category": "Payroll",
+    "subcategory": "Wages"
+  },
+  {
+    "code": "5100-0060",
+    "name": "FICA",
+    "category": "Payroll",
+    "subcategory": "Payroll Taxes"
+  },
+  {
+    "code": "5100-0070",
+    "name": "FUTA",
+    "category": "Payroll",
+    "subcategory": "Payroll Taxes"
+  },
+  {
+    "code": "5100-0080",
+    "name": "SUTA",
+    "category": "Payroll",
+    "subcategory": "Payroll Taxes"
+  },
+  {
+    "code": "5100-0090",
+    "name": "Other Payroll",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5100-0100",
+    "name": "Payroll Bonuses",
+    "category": "Payroll",
+    "subcategory": "Bonuses"
+  },
+  {
+    "code": "5100-0110",
+    "name": "Worker's Comp",
+    "category": "Payroll",
+    "subcategory": "\""
+  },
+  {
+    "code": "5100-0120",
+    "name": "Benefits",
+    "category": "Payroll",
+    "subcategory": "Benefits"
+  },
+  {
+    "code": "5100-0130",
+    "name": "Payroll Admin",
+    "category": "Payroll",
+    "subcategory": "Administration"
+  },
+  {
+    "code": "5100-0140",
+    "name": "Recruiting & Relocation",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5100-0150",
+    "name": "Payroll - Overtime",
+    "category": "Payroll",
+    "subcategory": "Wages"
+  },
+  {
+    "code": "5200-0010",
+    "name": "Electricity",
+    "category": "Utility Expense",
+    "subcategory": "Electric"
+  },
+  {
+    "code": "5200-0020",
+    "name": "Electricity - Resident Submeter",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0030",
+    "name": "Electricity - Model",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0040",
+    "name": "Electricity - Vacant",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0050",
+    "name": "Electricity - Office",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0060",
+    "name": "Electricity - Hot Water Heater",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0070",
+    "name": "Gas",
+    "category": "Utility Expense",
+    "subcategory": "Gas"
+  },
+  {
+    "code": "5200-0080",
+    "name": "Gas - Resident Submeter",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0090",
+    "name": "Gas - Model",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0100",
+    "name": "Gas - Vacant",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0110",
+    "name": "Gas - Pool & Spa",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0120",
+    "name": "Water",
+    "category": "Utility Expense",
+    "subcategory": "Water"
+  },
+  {
+    "code": "5200-0130",
+    "name": "Water - Resident Submeter",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0140",
+    "name": "Water - Vacant",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0150",
+    "name": "Water - Irrigation",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0160",
+    "name": "Water - Chilled Water",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0170",
+    "name": "Water - Steam Exp",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0180",
+    "name": "Sewer",
+    "category": "Utility Expense",
+    "subcategory": "Sewer"
+  },
+  {
+    "code": "5200-0190",
+    "name": "Sewer - Resident Submeter",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0200",
+    "name": "Sewer - Taxes",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0210",
+    "name": "Sewer - Vacant",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0220",
+    "name": "Trash Removal",
+    "category": "Utility Expense",
+    "subcategory": "Trash"
+  },
+  {
+    "code": "5200-0230",
+    "name": "Trash Recycling",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0240",
+    "name": "Cable / Satellite Service",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0250",
+    "name": "Internet Expense",
+    "category": "Utility Expense",
+    "subcategory": "Internet"
+  },
+  {
+    "code": "5200-0260",
+    "name": "Reimbursed Electricity",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0270",
+    "name": "Reimbursed Gas",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0280",
+    "name": "Reimbursed Utilities",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0290",
+    "name": "Reimbursed Water",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0300",
+    "name": "Reimbursed Sewer",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0310",
+    "name": "Reimbursed Trash Removal",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0320",
+    "name": "Reimbursed Vacant Recovery",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0330",
+    "name": "Reimbursed Electrical EV Station",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5200-0340",
+    "name": "Contract Utility Admin",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0010",
+    "name": "General Advertising & Marketing",
+    "category": "Leasing & Advertising",
+    "subcategory": "Marketing"
+  },
+  {
+    "code": "5300-0020",
+    "name": "Brochures, Sales materials",
+    "category": "Leasing & Advertising",
+    "subcategory": "Marketing Materials"
+  },
+  {
+    "code": "5300-0030",
+    "name": "Internet Advertising",
+    "category": "Leasing & Advertising",
+    "subcategory": "Digital Marketing"
+  },
+  {
+    "code": "5300-0040",
+    "name": "Internet Advertising",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0050",
+    "name": "Internet Advertising",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0060",
+    "name": "Promotional Items - Swag",
+    "category": "Leasing & Advertising",
+    "subcategory": "Promotional"
+  },
+  {
+    "code": "5300-0070",
+    "name": "Direct Mail",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0080",
+    "name": "Collaterals",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0090",
+    "name": "Lead Management",
+    "category": "Leasing & Advertising",
+    "subcategory": "Lead Management"
+  },
+  {
+    "code": "5300-0100",
+    "name": "Advertising Other",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0110",
+    "name": "Dues, Memberships & Sub.",
+    "category": "Leasing & Advertising",
+    "subcategory": "Memberships"
+  },
+  {
+    "code": "5300-0120",
+    "name": "Resident Functions",
+    "category": "Leasing & Advertising",
+    "subcategory": "Leasing Supplies"
+  },
+  {
+    "code": "5300-0130",
+    "name": "Gifts/Tickets",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0140",
+    "name": "Marketing-Gift Certificates",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0150",
+    "name": "Marketing - Prizes/Awards",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0160",
+    "name": "Special Events",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0170",
+    "name": "Marketing Supplies",
+    "category": "Leasing & Advertising",
+    "subcategory": "Marketing Materials"
+  },
+  {
+    "code": "5300-0180",
+    "name": "Flags, Balloons & Signs",
+    "category": "Leasing & Advertising",
+    "subcategory": "Signage"
+  },
+  {
+    "code": "5300-0190",
+    "name": "Banners",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0200",
+    "name": "Graphic Design",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0210",
+    "name": "PPC",
+    "category": "Leasing & Advertising",
+    "subcategory": "Digital Marketing"
+  },
+  {
+    "code": "5300-0220",
+    "name": "Third Party Referral Fee",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0230",
+    "name": "Property Refreshments",
+    "category": "Leasing & Advertising",
+    "subcategory": "Hospitality"
+  },
+  {
+    "code": "5300-0240",
+    "name": "Resident Referrals",
+    "category": "Leasing & Advertising",
+    "subcategory": "Referral Programs"
+  },
+  {
+    "code": "5300-0250",
+    "name": "Resident Move In/Renewal Gifts",
+    "category": "Leasing & Advertising",
+    "subcategory": "Resident Gifts"
+  },
+  {
+    "code": "5300-0260",
+    "name": "Resident Retention",
+    "category": "Leasing & Advertising",
+    "subcategory": "Retention Programs"
+  },
+  {
+    "code": "5300-0270",
+    "name": "Model Maintenance",
+    "category": "Leasing & Advertising",
+    "subcategory": "Model Units"
+  },
+  {
+    "code": "5300-0280",
+    "name": "Model Accessories",
+    "category": "Leasing & Advertising",
+    "subcategory": "Model Units"
+  },
+  {
+    "code": "5300-0290",
+    "name": "Clubhouse Fees",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0300",
+    "name": "Furniture Rental",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0310",
+    "name": "Other Mktg. - Non Adv.",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0320",
+    "name": "SEO",
+    "category": "Leasing & Advertising",
+    "subcategory": "Digital Marketing"
+  },
+  {
+    "code": "5300-0330",
+    "name": "Reputation Management",
+    "category": "Leasing & Advertising",
+    "subcategory": "Digital Marketing"
+  },
+  {
+    "code": "5300-0340",
+    "name": "Shopper Reports",
+    "category": "Leasing & Advertising",
+    "subcategory": "Market Research"
+  },
+  {
+    "code": "5300-0350",
+    "name": "Fitness Program",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0360",
+    "name": "Fitness Program - Property",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0370",
+    "name": "Activity Center",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0380",
+    "name": "Business Center",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0390",
+    "name": "Marketing Research",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5300-0400",
+    "name": "Social Media Management",
+    "category": "Leasing & Advertising",
+    "subcategory": "Digital Marketing"
+  },
+  {
+    "code": "5300-0410",
+    "name": "Website Expense",
+    "category": "Leasing & Advertising",
+    "subcategory": "Digital Marketing"
+  },
+  {
+    "code": "5300-0420",
+    "name": "Brokerage Commission Expense",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5355",
+    "name": "Less HST Tax",
+    "category": "Other Resident Income",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0010",
+    "name": "Office Phone",
+    "category": "General & Administrative",
+    "subcategory": "Communications"
+  },
+  {
+    "code": "5400-0020",
+    "name": "Cell Phones",
+    "category": "General & Administrative",
+    "subcategory": "Communications"
+  },
+  {
+    "code": "5400-0030",
+    "name": "Answering Service",
+    "category": "General & Administrative",
+    "subcategory": "Communications"
+  },
+  {
+    "code": "5400-0040",
+    "name": "Office Internet",
+    "category": "General & Administrative",
+    "subcategory": "Communications"
+  },
+  {
+    "code": "5400-0050",
+    "name": "Common Area TV",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0060",
+    "name": "Office Supplies",
+    "category": "General & Administrative",
+    "subcategory": "Office Supplies"
+  },
+  {
+    "code": "5400-0070",
+    "name": "Misc Office Expense",
+    "category": "General & Administrative",
+    "subcategory": "Office Supplies"
+  },
+  {
+    "code": "5400-0080",
+    "name": "Office Equipment",
+    "category": "General & Administrative",
+    "subcategory": "Equipment"
+  },
+  {
+    "code": "5400-0090",
+    "name": "Office Equipment Purchase",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0100",
+    "name": "Office & Equipment",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0110",
+    "name": "Office Cleaning",
+    "category": "General & Administrative",
+    "subcategory": "Office Maintenance"
+  },
+  {
+    "code": "5400-0120",
+    "name": "Postage",
+    "category": "General & Administrative",
+    "subcategory": "Communications"
+  },
+  {
+    "code": "5400-0130",
+    "name": "Express Mail",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0140",
+    "name": "Furniture Rental",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0150",
+    "name": "Furniture Purchases",
+    "category": "General & Administrative",
+    "subcategory": "Office Costs"
+  },
+  {
+    "code": "5400-0160",
+    "name": "Printing",
+    "category": "General & Administrative",
+    "subcategory": "Office Costs"
+  },
+  {
+    "code": "5400-0170",
+    "name": "Copier Expense",
+    "category": "General & Administrative",
+    "subcategory": "Equipment"
+  },
+  {
+    "code": "5400-0180",
+    "name": "Forms",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0190",
+    "name": "Licenses",
+    "category": "General & Administrative",
+    "subcategory": "Licenses & Permits"
+  },
+  {
+    "code": "5400-0200",
+    "name": "Kingsley Survey",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0210",
+    "name": "Dues & Subscriptions",
+    "category": "General & Administrative",
+    "subcategory": "Memberships"
+  },
+  {
+    "code": "5400-0220",
+    "name": "Courtesy Patrol",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0230",
+    "name": "Training & Education",
+    "category": "General & Administrative",
+    "subcategory": "Training"
+  },
+  {
+    "code": "5400-0240",
+    "name": "Training Travel",
+    "category": "General & Administrative",
+    "subcategory": "Banking"
+  },
+  {
+    "code": "5400-0250",
+    "name": "Eviction/Legal Fees",
+    "category": "General & Administrative",
+    "subcategory": "Legal"
+  },
+  {
+    "code": "5400-0260",
+    "name": "Bank Account Fees",
+    "category": "General & Administrative",
+    "subcategory": "Banking"
+  },
+  {
+    "code": "5400-0270",
+    "name": "Merchant Account Fees",
+    "category": "General & Administrative",
+    "subcategory": "Banking"
+  },
+  {
+    "code": "5400-0280",
+    "name": "Employee Recognition",
+    "category": "General & Administrative",
+    "subcategory": "Employee Programs"
+  },
+  {
+    "code": "5400-0290",
+    "name": "Employee Meetings",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0300",
+    "name": "Corporate Events",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0310",
+    "name": "Client Gifts",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0320",
+    "name": "Travel & Entertainment",
+    "category": "General & Administrative",
+    "subcategory": "Technology"
+  },
+  {
+    "code": "5400-0330",
+    "name": "Airfare",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0340",
+    "name": "Lodging",
+    "category": "General & Administrative",
+    "subcategory": "Technology"
+  },
+  {
+    "code": "5400-0350",
+    "name": "Rental Car",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0360",
+    "name": "Meals - Travel",
+    "category": "General & Administrative",
+    "subcategory": "Technology"
+  },
+  {
+    "code": "5400-0370",
+    "name": "Meals - Non Travel",
+    "category": "General & Administrative",
+    "subcategory": "Technology"
+  },
+  {
+    "code": "5400-0380",
+    "name": "Entertainment",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0390",
+    "name": "Other Travel",
+    "category": "General & Administrative",
+    "subcategory": "Communications"
+  },
+  {
+    "code": "5400-0400",
+    "name": "Administrative Other",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0410",
+    "name": "Charitable Contrib. Expense",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0420",
+    "name": "Political Contributions",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0430",
+    "name": "Computer Expense",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0440",
+    "name": "Computer Software",
+    "category": "General & Administrative",
+    "subcategory": "Technology"
+  },
+  {
+    "code": "5400-0450",
+    "name": "Computer Software Other",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0455",
+    "name": "Resident Screening Fees",
+    "category": "General & Administrative",
+    "subcategory": "Resident Services"
+  },
+  {
+    "code": "5400-0460",
+    "name": "Computer Supplies",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0470",
+    "name": "Gov Licenses, Fees & Permits",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0480",
+    "name": "Inspection Fees",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0490",
+    "name": "Green Property Licenses",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0500",
+    "name": "Apt Association Dues",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0520",
+    "name": "Office Rent",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0530",
+    "name": "Accounting Expense",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0540",
+    "name": "Hauling & Storage",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0550",
+    "name": "Resident Liability Insurance Expense",
+    "category": "General & Administrative",
+    "subcategory": "Insurance"
+  },
+  {
+    "code": "5400-0560",
+    "name": "Vehicle R&M",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0570",
+    "name": "Vehicle Rental",
+    "category": "General & Administrative",
+    "subcategory": "Transportation"
+  },
+  {
+    "code": "5400-0580",
+    "name": "Vehicle Ins & Licenses",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0590",
+    "name": "Uniforms - Administrative",
+    "category": "General & Administrative",
+    "subcategory": "Uniforms"
+  },
+  {
+    "code": "5400-0600",
+    "name": "Other Uniforms",
+    "category": "General & Administrative",
+    "subcategory": "Transportation"
+  },
+  {
+    "code": "5400-0610",
+    "name": "Media Licenses/Subscriptions",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5400-0620",
+    "name": "Resident Programs Expense",
+    "category": "General & Administrative",
+    "subcategory": "Office Supplies"
+  },
+  {
+    "code": "5400-2900",
+    "name": "Employee Meetings",
+    "category": "General & Administrative",
+    "subcategory": "Employee Programs"
+  },
+  {
+    "code": "5470",
+    "name": "Bank Recon Adjustments",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0010",
+    "name": "Building & Structure",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0020",
+    "name": "Building & Maintenance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Building Maintenance"
+  },
+  {
+    "code": "5500-0030",
+    "name": "Building & Maintenance Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Maintenance Supplies"
+  },
+  {
+    "code": "5500-0040",
+    "name": "Roof",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0050",
+    "name": "Gutter",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0060",
+    "name": "Lighting",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0070",
+    "name": "General Property",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0080",
+    "name": "General Property Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0090",
+    "name": "Corridors",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0100",
+    "name": "Exterior Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0110",
+    "name": "Amenities R&M",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0120",
+    "name": "Ceiling/Interior Walls",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0130",
+    "name": "Parking",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0135",
+    "name": "Parking Lot Rental",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0140",
+    "name": "Garage",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0150",
+    "name": "Garage R&M",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0160",
+    "name": "Garage Management Fee",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0170",
+    "name": "Garage Taxes",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0180",
+    "name": "Garage Other",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0190",
+    "name": "Roadway",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0200",
+    "name": "Sidewalks",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0210",
+    "name": "Parking & Garage Cleaning",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0220",
+    "name": "Parking & Garage Striping",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0230",
+    "name": "Parking & Garage Lighting",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0240",
+    "name": "Parking Lot Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0250",
+    "name": "Interior Painting Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0260",
+    "name": "Interior Painting",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Painting"
+  },
+  {
+    "code": "5500-0265",
+    "name": "Interior Painting Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0270",
+    "name": "Exterior Painting",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0280",
+    "name": "Exterior Painting Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0290",
+    "name": "Exterior Painting Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0300",
+    "name": "Elevator Maintenance Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Capital Replacements"
+  },
+  {
+    "code": "5500-0310",
+    "name": "Elevator Maintenance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0320",
+    "name": "Elevator Telephone",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0330",
+    "name": "Elevator Inspection Fees",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0340",
+    "name": "Elevator Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0350",
+    "name": "Electrical",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Electrical"
+  },
+  {
+    "code": "5500-0360",
+    "name": "Electrical Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0370",
+    "name": "Electrical Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0380",
+    "name": "Plumbing",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Plumbing"
+  },
+  {
+    "code": "5500-0390",
+    "name": "Plumbing Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0400",
+    "name": "Plumbing Other",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0410",
+    "name": "HVAC",
+    "category": "Repairs & Maintenance",
+    "subcategory": "HVAC"
+  },
+  {
+    "code": "5500-0420",
+    "name": "HVAC Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0430",
+    "name": "HVAC Maint. Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0440",
+    "name": "HVAC R&M",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0450",
+    "name": "HVAC Other",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0460",
+    "name": "Water Heater",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0470",
+    "name": "Water Extraction",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0480",
+    "name": "Water Damage - Carpentry",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0490",
+    "name": "Water Damage - Painting",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0500",
+    "name": "Ceiling Fans",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0510",
+    "name": "Tenant Decorations",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0520",
+    "name": "Vacant Unit",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0530",
+    "name": "Environmental Fees",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0540",
+    "name": "Signage",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Signage"
+  },
+  {
+    "code": "5500-0550",
+    "name": "Signage Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0560",
+    "name": "Misc. Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0570",
+    "name": "Housekeeping",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0580",
+    "name": "Cleaning Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Cleaning"
+  },
+  {
+    "code": "5500-0590",
+    "name": "Power Wash / Steam Clean",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0600",
+    "name": "Window Washing",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0610",
+    "name": "Utility Vehicle Maintenance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0620",
+    "name": "Vehicle Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0630",
+    "name": "Small Equipment",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0640",
+    "name": "Pest Control",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Pest Control"
+  },
+  {
+    "code": "5500-0650",
+    "name": "Swimming Pool",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Pool Maintenance"
+  },
+  {
+    "code": "5500-0660",
+    "name": "Swimming Pool Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0670",
+    "name": "Swimming Pool Licenses",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0680",
+    "name": "Swimming Pool Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0690",
+    "name": "Swimming Pool FF&E",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0700",
+    "name": "Fountain Repairs/Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0710",
+    "name": "Recreation Area Repairs & Supplies",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Recreation Areas"
+  },
+  {
+    "code": "5500-0720",
+    "name": "Security Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Capital Expenditures"
+  },
+  {
+    "code": "5500-0730",
+    "name": "Security Monitoring Equipment",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0740",
+    "name": "Security R&M",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0750",
+    "name": "Security Fees & Permits",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0760",
+    "name": "Security Equipment",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0770",
+    "name": "Security Vehicle",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0780",
+    "name": "System Key Cards",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0790",
+    "name": "Security - Other",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0800",
+    "name": "Security Life Safety",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0810",
+    "name": "Misc. Security",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0820",
+    "name": "Mold Remediation",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0830",
+    "name": "Snow Removal/Parking Lot",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0840",
+    "name": "Windows",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Windows"
+  },
+  {
+    "code": "5500-0850",
+    "name": "Window Coverings",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0860",
+    "name": "Doors",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0870",
+    "name": "Key/Lock Expense",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Security"
+  },
+  {
+    "code": "5500-0880",
+    "name": "Fire Extinguisher, 1st Aid",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0890",
+    "name": "Sprinkler System",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0900",
+    "name": "Fire Damage",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0910",
+    "name": "Misc Fire Protection",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Fire Safety"
+  },
+  {
+    "code": "5500-0920",
+    "name": "Alarm Expense",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0930",
+    "name": "Laundry",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0940",
+    "name": "Plumbing Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0950",
+    "name": "Gate Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0960",
+    "name": "Access Gate & Surveillance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0970",
+    "name": "Lift Station Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0980",
+    "name": "Interior Plant Maintenance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-0990",
+    "name": "Misc Contract Fee",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1000",
+    "name": "Maintenance Other",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1010",
+    "name": "Unit Refurbishment",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1020",
+    "name": "Appliances",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Appliances"
+  },
+  {
+    "code": "5500-1030",
+    "name": "Appliance Supplies/Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Appliances"
+  },
+  {
+    "code": "5500-1040",
+    "name": "Countertop/Kitchen Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1050",
+    "name": "Bathroom Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1060",
+    "name": "Mirror Repairs",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1070",
+    "name": "Glass Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1080",
+    "name": "Glass/Screen/Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1090",
+    "name": "Safety Tool Equip/Rep/Sup",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Safety Equipment"
+  },
+  {
+    "code": "5500-1100",
+    "name": "Equipment",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1110",
+    "name": "Carpet Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1120",
+    "name": "Carpet Replacement",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Flooring"
+  },
+  {
+    "code": "5500-1130",
+    "name": "Carpet Contract",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1140",
+    "name": "Vinyl/Tile",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1150",
+    "name": "Misc R&M - Interior",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1160",
+    "name": "Misc R&M - Exterior",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1170",
+    "name": "Uniforms - Maintenance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Uniforms"
+  },
+  {
+    "code": "5500-1180",
+    "name": "Offsite Storage Units",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1190",
+    "name": "Internet & Cable Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1200",
+    "name": "Repairs and Maintenance - pandemic/natural disaste",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1210",
+    "name": "Furniture Repair",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5500-1220",
+    "name": "Replacements",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0010",
+    "name": "Turnover - General Cleaning",
+    "category": "Turnover",
+    "subcategory": "Cleaning"
+  },
+  {
+    "code": "5600-0020",
+    "name": "Turnover - Cleaning Supplies",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0030",
+    "name": "Turnover - Trash Removal",
+    "category": "Turnover",
+    "subcategory": "Trash Removal"
+  },
+  {
+    "code": "5600-0040",
+    "name": "Turnover - Painting Supplies",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0050",
+    "name": "Turnover - Painting Contract",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0060",
+    "name": "Turnover - Paint & Decor",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0070",
+    "name": "Turnover - Rehab",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0080",
+    "name": "Turnover - Window Coverings",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0090",
+    "name": "Turnover - Window Cleaning",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0100",
+    "name": "Turnover - Carpet/Tile",
+    "category": "Turnover",
+    "subcategory": "Flooring"
+  },
+  {
+    "code": "5600-0110",
+    "name": "Turnover - Carpet Repair",
+    "category": "Turnover",
+    "subcategory": "Flooring"
+  },
+  {
+    "code": "5600-0120",
+    "name": "Turnover - Carpet Cleaning",
+    "category": "Turnover",
+    "subcategory": "Cleaning"
+  },
+  {
+    "code": "5600-0130",
+    "name": "Turnover - Carpet Replacement",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0140",
+    "name": "Turnover - Vinyl Repair",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0150",
+    "name": "Turnover - Vinyl Replacement",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0160",
+    "name": "Turnover - Bathroom",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0170",
+    "name": "Turnover - Appliance Repair",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0180",
+    "name": "Turnover - Plumbing",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0190",
+    "name": "Turnover - Resurfacing",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0200",
+    "name": "Turnover - Lighting",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0210",
+    "name": "Turnover - Doors/Cabinets",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0220",
+    "name": "Turnover - Countertops",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0230",
+    "name": "Turnover - Wall Coverings",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0240",
+    "name": "Turnover - Janitorial Contract",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0250",
+    "name": "Turnover - Handyman Contract",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5600-0260",
+    "name": "Turnover - Other",
+    "category": "Turnover",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5700-0010",
+    "name": "Landscape Contract",
+    "category": "Contracts",
+    "subcategory": "Landscaping"
+  },
+  {
+    "code": "5700-0020",
+    "name": "Flowers",
+    "category": "Contracts",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5700-0030",
+    "name": "Landscape Supplies",
+    "category": "Contracts",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5700-0040",
+    "name": "Plants & Plant Maintenance",
+    "category": "Contracts",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5700-0050",
+    "name": "Replacement Plants",
+    "category": "Contracts",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5700-0060",
+    "name": "Landscape Equipment",
+    "category": "Contracts",
+    "subcategory": "Other"
+  },
+  {
+    "code": "5700-0070",
+    "name": "Other Landscaping",
+    "category": "Contracts",
+    "subcategory": "Landscaping"
+  },
+  {
+    "code": "5700-0080",
+    "name": "Snow Removal",
+    "category": "Contracts",
+    "subcategory": "Snow Removal"
+  },
+  {
+    "code": "5700-0090",
+    "name": "Irrigation/Sprinkler Repairs",
+    "category": "Contracts",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6000-0010",
+    "name": "Retail Admin",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6000-0020",
+    "name": "Retail Utilities",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6000-0030",
+    "name": "Retail Maintenance",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6000-0040",
+    "name": "Retail Signage",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6000-1000",
+    "name": "Supplies and Marketing - pandemic/natural disaster",
+    "category": "Leasing & Advertising",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6100-0010",
+    "name": "Management Fees #1",
+    "category": "Management Fee",
+    "subcategory": "Property Management"
+  },
+  {
+    "code": "6100-0020",
+    "name": "Management Fees #2",
+    "category": "Management Fee",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6100-0030",
+    "name": "Management Fees #3",
+    "category": "Management Fee",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6100-0040",
+    "name": "Incentive Mgt Fees",
+    "category": "Management Fee",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6200-0010",
+    "name": "Property Insurance",
+    "category": "Property Insurance",
+    "subcategory": "Property Insurance"
+  },
+  {
+    "code": "6200-0020",
+    "name": "Earthquake Insurance",
+    "category": "Property Insurance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6200-0030",
+    "name": "Auto Insurance",
+    "category": "Property Insurance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6200-0040",
+    "name": "Flood Insurance",
+    "category": "Property Insurance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6200-0050",
+    "name": "Other Insurance",
+    "category": "Property Insurance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6240",
+    "name": "Checks",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6300-0010",
+    "name": "Real Estate Taxes",
+    "category": "Property Tax",
+    "subcategory": "Real Estate Tax"
+  },
+  {
+    "code": "6300-0020",
+    "name": "Personal Property Tax",
+    "category": "Property Tax",
+    "subcategory": "Personal Property Tax"
+  },
+  {
+    "code": "6300-0030",
+    "name": "Taxes Other",
+    "category": "Property Tax",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6300-0040",
+    "name": "Sales Tax Expense",
+    "category": "Property Tax",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6300-0050",
+    "name": "City Business Tax",
+    "category": "Property Tax",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6337",
+    "name": "Portfolio Manager",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6345",
+    "name": "Payroll Tax",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6367",
+    "name": "Payroll Overtime",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6375",
+    "name": "Workers Comp - Maint.",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6385",
+    "name": "Health Ins. - Maint",
+    "category": "Payroll",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0010",
+    "name": "Accounting Fees",
+    "category": "General & Administrative",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6400-0020",
+    "name": "Partnership Accounting",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0030",
+    "name": "Audit Fees",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0040",
+    "name": "Partnership Legal Fees",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0050",
+    "name": "Eviction Legal Fees",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0060",
+    "name": "Other Legal Fees",
+    "category": "General & Administrative",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6400-0070",
+    "name": "Tax Consulting Fees",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0080",
+    "name": "Tax Filing Fees",
+    "category": "General & Administrative",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6400-0090",
+    "name": "Appraisal Fees",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0100",
+    "name": "Consultant - Other",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6400-0110",
+    "name": "Consultant - Engineers",
+    "category": "General & Administrative",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6465",
+    "name": "Telephone - Residents",
+    "category": "Utility Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0000",
+    "name": "Replacements - General",
+    "category": "Replacements",
+    "subcategory": "Capital Replacements"
+  },
+  {
+    "code": "6500-0010",
+    "name": "Appliances Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0020",
+    "name": "Counters, Cabinets, & Tub Resurfacing Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0030",
+    "name": "Carpet Replacement",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0040",
+    "name": "Vinyl & Tile Replacement",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0050",
+    "name": "Amenities Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0060",
+    "name": "Building Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0070",
+    "name": "Window Coverings Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0080",
+    "name": "Equipment Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0090",
+    "name": "HVAC Replacement",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0100",
+    "name": "Water Heaters Repl.",
+    "category": "Replacements",
+    "subcategory": "Professional Services"
+  },
+  {
+    "code": "6500-0110",
+    "name": "Grounds Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0120",
+    "name": "Light Fixtures Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0130",
+    "name": "Windows & Screens Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0140",
+    "name": "Parking Lot Replacement",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0150",
+    "name": "Pool/Spa",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0160",
+    "name": "Gutters & Downspouts",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0170",
+    "name": "Roofing Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0180",
+    "name": "Misc. Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0190",
+    "name": "Other Replacement",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0200",
+    "name": "Furniture Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0210",
+    "name": "Hallway/Cmn. Area Flooring",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6500-0220",
+    "name": "Exterior Painting Repl.",
+    "category": "Replacements",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6515",
+    "name": "Utility Billing Expense",
+    "category": "Utility Expense",
+    "subcategory": "Utility Billing"
+  },
+  {
+    "code": "6630-1000",
+    "name": "Cleaning and Janitorial - pandemic/natural disaste",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6705",
+    "name": "Mileage & Gas",
+    "category": "Repairs & Maintenance",
+    "subcategory": "Transportation"
+  },
+  {
+    "code": "6905",
+    "name": "HST Fee",
+    "category": "Property Insurance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "6910",
+    "name": "Casualty Loss",
+    "category": "Property Insurance",
+    "subcategory": "Casualty Loss"
+  },
+  {
+    "code": "6925",
+    "name": "Transfer to Affiliate",
+    "category": "Property Insurance",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7100-0010",
+    "name": "Owner Legal",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7100-0020",
+    "name": "Owner Taxes",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Taxes"
+  },
+  {
+    "code": "7100-0030",
+    "name": "Owner Accounting",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Accounting"
+  },
+  {
+    "code": "7100-0040",
+    "name": "Asset Management Fee",
+    "category": "Asset Management Fee",
+    "subcategory": "Asset Management"
+  },
+  {
+    "code": "7100-0050",
+    "name": "Owner Travel",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Travel"
+  },
+  {
+    "code": "7100-0060",
+    "name": "Other Owner Entity Expense",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Expenses"
+  },
+  {
+    "code": "7100-0070",
+    "name": "Construction Management Fee",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7100-0080",
+    "name": "Owner Meals",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Meals"
+  },
+  {
+    "code": "7100-0090",
+    "name": "Distribution to Owners",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7100-0100",
+    "name": "Management Bonus",
+    "category": "Other Owner Expenses",
+    "subcategory": "Management Bonus"
+  },
+  {
+    "code": "7200-0010",
+    "name": "Mortgage Interest",
+    "category": "Debt Service",
+    "subcategory": "Mortgage Interest"
+  },
+  {
+    "code": "7200-0020",
+    "name": "Line of Credit Interest",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0025",
+    "name": "Interest Expense",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0030",
+    "name": "Supplemental Mortgage Interest",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0040",
+    "name": "Prepayment Penalty",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0050",
+    "name": "Mortgage Insurance Premium",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0060",
+    "name": "Loan Guarantee Fee",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0070",
+    "name": "Loan Rate Cap",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0080",
+    "name": "Master Lease Rent",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0090",
+    "name": "Master Lease Rent - Offset",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0100",
+    "name": "Master Lease Mortgage Principal",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0110",
+    "name": "Master Lease Reserve",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0120",
+    "name": "Master Lease Reserve Reimbursement",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0130",
+    "name": "Ground Lease",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7200-0140",
+    "name": "Master Lease Mortgage Interest",
+    "category": "Debt Service",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0010",
+    "name": "CapEx Bathroom Remodeling",
+    "category": "CapEx",
+    "subcategory": "Capital Expenditures"
+  },
+  {
+    "code": "7300-0020",
+    "name": "CapEx Bathroom Resurfacing",
+    "category": "CapEx",
+    "subcategory": "HVAC"
+  },
+  {
+    "code": "7300-0030",
+    "name": "CapEx Glass/Mirror Replacement",
+    "category": "CapEx",
+    "subcategory": "Flooring"
+  },
+  {
+    "code": "7300-0040",
+    "name": "CapEx Carpeting",
+    "category": "CapEx",
+    "subcategory": "Flooring"
+  },
+  {
+    "code": "7300-0050",
+    "name": "CapEx Vinyl",
+    "category": "CapEx",
+    "subcategory": "Roofing"
+  },
+  {
+    "code": "7300-0060",
+    "name": "CapEx Other Flooring Replacement",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0070",
+    "name": "CapEx Apartment Interiors",
+    "category": "CapEx",
+    "subcategory": "Unit Interiors"
+  },
+  {
+    "code": "7300-0080",
+    "name": "CapEx Ceiling Fans",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0090",
+    "name": "CapEx Interiors - Other",
+    "category": "CapEx",
+    "subcategory": "Unit Interiors"
+  },
+  {
+    "code": "7300-0100",
+    "name": "CapEx Model Renovation",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0110",
+    "name": "Corp/Guest Suite",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0120",
+    "name": "CapEx Amenities",
+    "category": "CapEx",
+    "subcategory": "Amenities"
+  },
+  {
+    "code": "7300-0130",
+    "name": "CapEx Engineer/Design",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0140",
+    "name": "CapEx Professional Fees",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0150",
+    "name": "CapEx Building & Structures",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0160",
+    "name": "CapEx Infrastructure Upgrade",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0170",
+    "name": "CapEx Foundations & Slab",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0180",
+    "name": "CapEx Insulation",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0190",
+    "name": "CapEx Exterior",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0200",
+    "name": "CapEx Siding",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0210",
+    "name": "CapEx Stairs & Landings",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0220",
+    "name": "CapEx Site Improvements",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0230",
+    "name": "CapEx Building Improvements - Contra",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0240",
+    "name": "CapEx Exterior Lighting",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0250",
+    "name": "CapEx Retaining Wall & Erosion Rep",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0260",
+    "name": "CapEx Asbestos Abatement",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0270",
+    "name": "CapEx Boiler",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0280",
+    "name": "CapEx Fence Repair/Replacements",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0290",
+    "name": "CapEx Sprinkler System",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0300",
+    "name": "CapEx Pest Control",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0310",
+    "name": "CapEx Monument",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0320",
+    "name": "CapEx Stucco",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0330",
+    "name": "CapEx Water Submeters",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0340",
+    "name": "CapEx Misc Buildings",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0350",
+    "name": "CapEx Balconies & Decks",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0360",
+    "name": "CapEx Chimneys",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0370",
+    "name": "CapEx Carports",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0380",
+    "name": "CapEx Common Area",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0390",
+    "name": "CapEx Common Area Carpets",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0400",
+    "name": "CapEx Common Area Vinyl",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0410",
+    "name": "CapEx Computer Hardware/Software",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0420",
+    "name": "CapEx Window Coverings",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0430",
+    "name": "CapEx Electrical",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0440",
+    "name": "CapEx Clubhouse & Fitness Center",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0450",
+    "name": "CapEx Exercise Room Equipment",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0460",
+    "name": "CapEx Equipment",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0470",
+    "name": "CapEx HVAC",
+    "category": "CapEx",
+    "subcategory": "HVAC"
+  },
+  {
+    "code": "7300-0480",
+    "name": "CapEx Garage",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0490",
+    "name": "CapEx Furniture & Fixtures",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0500",
+    "name": "CapEx Furniture & Office Equipment",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0510",
+    "name": "CapEx Office Furniture",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0520",
+    "name": "CapEx Laundry",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0530",
+    "name": "CapEx Laundry Retrofit",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0540",
+    "name": "CapEx Signage",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0550",
+    "name": "CapEx Heavy Equipment/Tools",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0560",
+    "name": "CapEx Interior Painting",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0570",
+    "name": "CapEx Emergency Repairs & Remediation",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0580",
+    "name": "CapEx Kitchen Remodeling",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0590",
+    "name": "CapEx Cabinets",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0600",
+    "name": "CapEx Countertops",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0610",
+    "name": "CapEx Dishwashers",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0620",
+    "name": "CapEx Compactor Installation",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0630",
+    "name": "CapEx Disposals",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0640",
+    "name": "CapEx Microwaves",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0650",
+    "name": "CapEx Ovens",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0660",
+    "name": "CapEx Ranges",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0670",
+    "name": "CapEx Hoods",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0680",
+    "name": "CapEx Refrigerators",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0690",
+    "name": "CapEx Hardward Fixture/Supplies",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0700",
+    "name": "CapEx Landscaping",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0710",
+    "name": "CapEx Landscaping - Trees",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0720",
+    "name": "CapEx Landscaping - Rocks",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0730",
+    "name": "CapEx Paving & Landscaping",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0740",
+    "name": "CapEx Drainage",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0750",
+    "name": "CapEx Walkways",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0760",
+    "name": "CapEx Tree Trimming Seasonal",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0770",
+    "name": "CapEx Miscellaneous Land",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0780",
+    "name": "CapEx Carpentry Work",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0790",
+    "name": "CapEx Deck & Stairs",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0800",
+    "name": "CapEx Lighting Fixtures",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0810",
+    "name": "CapEx Painting",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0820",
+    "name": "CapEx Painting & Staining",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0830",
+    "name": "CapEx Molding",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0840",
+    "name": "CapEx Masonry",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0850",
+    "name": "CapEx Windows",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0860",
+    "name": "CapEx Screen Replacement",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0870",
+    "name": "CapEx Doors",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0880",
+    "name": "CapEx Parking Lot",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0890",
+    "name": "CapEx Paving",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0900",
+    "name": "CapEx Asphalt Repair",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0910",
+    "name": "CapEx Plumbing",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0920",
+    "name": "CapEx Pool Furniture",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0930",
+    "name": "CapEx Pool/Spa",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0940",
+    "name": "CapEx Pool",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0950",
+    "name": "CapEx Tennis Courts",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0960",
+    "name": "CapEx Fountains",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0970",
+    "name": "CapEx Gutters & Downspouts",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0980",
+    "name": "CapEx Roofs",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-0990",
+    "name": "CapEx Elevators",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1000",
+    "name": "CapEx Land Fencing",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1010",
+    "name": "CapEx Motor Vehicles",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1020",
+    "name": "Capital Expenditures",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1030",
+    "name": "CapEx Life Safety",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1040",
+    "name": "CapEx Fire Repairs",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1050",
+    "name": "CapEx Fire Repairs - Insurance Reimbursemet",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1060",
+    "name": "Miscellaneous CapEx",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1070",
+    "name": "CapEx Security Systems",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1090",
+    "name": "CapEx Other Personal Property",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1100",
+    "name": "CapEx Other Non-Routine Services",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1110",
+    "name": "CapEx Association Land",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1120",
+    "name": "Non-Routine - Ins. Deductible",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1130",
+    "name": "Prior Year Incentive Fee",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1140",
+    "name": "Other Capital - Contra",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1150",
+    "name": "ADA",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1160",
+    "name": "Non - Recurring Maintenance",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1170",
+    "name": "Accrued Capital Asset",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1180",
+    "name": "Lease-Up Costs",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7300-1190",
+    "name": "Construction In Progress",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7560-1000",
+    "name": "Land Acquisition",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7570-1000",
+    "name": "Appraisal / Market Study",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7570-1010",
+    "name": "App Fees",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7580-1000",
+    "name": "Engineering",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7580-1005",
+    "name": "Legal Fees",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7580-1010",
+    "name": "Architechtural Services",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7580-1080",
+    "name": "Development Fees",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "7690-5000",
+    "name": "Construction in Progress Contra Account",
+    "category": "CapEx",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8000-0010",
+    "name": "Depreciation Expense",
+    "category": "Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8000-0100",
+    "name": "Depreciation - Equipment",
+    "category": "Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8000-0120",
+    "name": "Depreciation - Other Capital",
+    "category": "Expense",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8200-0010",
+    "name": "Amortization Expense",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8200-0020",
+    "name": "Amortization - Loan Costs",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8200-0040",
+    "name": "Amortization - Start-Up Costs",
+    "category": "Other Owner Expenses",
+    "subcategory": "Amortization"
+  },
+  {
+    "code": "8200-0200",
+    "name": "Amortization - Loan Costs",
+    "category": "Other Owner Expenses",
+    "subcategory": "Amortization"
+  },
+  {
+    "code": "8500-0010",
+    "name": "Non Oper - Legal",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Expenses"
+  },
+  {
+    "code": "8500-0020",
+    "name": "Non Oper - Consulting Fees",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Distribution"
+  },
+  {
+    "code": "8500-0030",
+    "name": "Prior Year Property Taxes",
+    "category": "Other Owner Expenses",
+    "subcategory": "Owner Contribution"
+  },
+  {
+    "code": "8500-0040",
+    "name": "Prior Year Adjustment",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0050",
+    "name": "PPP Loan Forgiveness",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0060",
+    "name": "Income/Gain - Non Op.",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0070",
+    "name": "Expense/Loss - Non Op.",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0080",
+    "name": "Hazard Pay",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0090",
+    "name": "Non-Op Write off - pandemic/natural disaster",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0100",
+    "name": "Non-Op supplies and marketing - pandemic/natural d",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0110",
+    "name": "Non-Op repairs and maintenance - pandemic/natural",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0120",
+    "name": "Non-Op cleaning and janitorial - pandemic/natural",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  },
+  {
+    "code": "8500-0130",
+    "name": "Non Op Concession - pandemic/natural disaster",
+    "category": "Other Owner Expenses",
+    "subcategory": "Other"
+  }
+]

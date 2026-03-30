@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Test Deal",
+    "market": "Salt Lake",
+    "units": null,
+    "id": "3dcaa63c-b1e8-45dc-bcf7-4fab4a03bdcb",
+    "createdAt": "2026-03-27T18:53:31.188Z",
+    "assumptions": {
+      "vacancyPct": 4,
+      "rentGrowth": 3,
+      "expenseGrowth": 2,
+      "mgmtFeePct": 3,
+      "capRate": 6,
+      "exitCapRate": 5.5,
+      "purchasePrice": null,
+      "projectionYears": 7
+    },
+    "proformaT12": {
+      "grossPotentialRent": 12548613.09,
+      "lossToLease": 323621.77999999997,
+      "physicalVacancy": 107280,
+      "economicVacancy": 108556.75,
+      "modelEmployeeUnits": 75029.08,
+      "effectiveGrossRent": 11934125.48,
+      "otherIncome": 1075171.32,
+      "rubs": 1028342.56,
+      "commercialIncome": 0,
+      "totalIncome": 14037639.360000001,
+      "payroll": 1222944.92,
+      "utilities": 1913475.61,
+      "leasingAdvertising": 382148.65,
+      "generalAdministrative": 339001.82999999996,
+      "repairsMaintenance": 2514827.54,
+      "propertyInsurance": 554860.59,
+      "managementFee": 635068.24,
+      "propertyTax": 590747.01,
+      "totalOperatingExpenses": 8153074.390000001,
+      "noi": 5884564.970000001,
+      "capexReserves": 543859.5,
+      "assetManagementFee": 0,
+      "debtService": 1226681.35,
+      "propertyName": "Test Deal",
+      "source": "upload"
+    }
+  },
+  {
+    "name": "Test Deal 2",
+    "market": "Salt Lake",
+    "units": null,
+    "assumptions": {
+      "vacancyPct": 5,
+      "rentGrowth": 2,
+      "expenseGrowth": 2,
+      "mgmtFeePct": 3,
+      "capRate": 5,
+      "exitCapRate": 5.5,
+      "purchasePrice": null,
+      "projectionYears": 7
+    },
+    "id": "71fbbe8f-d727-4e0d-82dd-79b903338e18",
+    "createdAt": "2026-03-27T23:02:39.376Z"
+  }
+]
